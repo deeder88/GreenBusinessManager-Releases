@@ -21,9 +21,13 @@
 
 ---
 
-## 🆕 Changelog Versione 1.3.7
+## 🆕 Changelog Versione 1.3.8
 
-### v1.3.7 (Build 10307) - Rilascio Corrente
+### v1.3.8 (Build 10308) - Rilascio Corrente
+- **Firma Unificata Keystore (SHA-1 Condiviso)**: Integrato il keystore condiviso `debug.keystore` nel progetto per garantire che l'impronta SHA-1 (`49:82:A8:AF:1F:85:3A:DD:E9:7B:1F:FE:7E:BA:46:0E:D7:B9:CD:C2`) sia identica sia sulle build locali di Debug che sugli APK di Release distribuiti tramite GitHub Actions, risolvendo definitivamente l'errore `Status Code 10` su Google Drive Sign-In.
+- **Aggiornamento Dipendenze & Build**: Bumping versione a `1.3.8` (Build `10308`).
+
+### v1.3.7 (Build 10307)
 - **Risoluzione Gestione Icona Launcher Android**: Ripristinato il cambio dinamico dell'icona dell'applicazione tramite `PackageManager.setComponentEnabledSetting` e le varianti di sistema, oltre al supporto per il logo personalizzato (120x120px) per l'interfaccia e l'intestazione aziendale.
 - **Aggiornamento Dipendenze & Build**: Bumping versione a `1.3.7` (Build `10307`).
 
