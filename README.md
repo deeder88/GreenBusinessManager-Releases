@@ -21,9 +21,13 @@
 
 ---
 
-## 🆕 Changelog Versione 1.3.6
+## 🆕 Changelog Versione 1.3.7
 
-### v1.3.6 (Build 10306) - Rilascio Corrente
+### v1.3.7 (Build 10307) - Rilascio Corrente
+- **Risoluzione Gestione Icona Launcher Android**: Ripristinato il cambio dinamico dell'icona dell'applicazione tramite `PackageManager.setComponentEnabledSetting` e le varianti di sistema, oltre al supporto per il logo personalizzato (120x120px) per l'interfaccia e l'intestazione aziendale.
+- **Aggiornamento Dipendenze & Build**: Bumping versione a `1.3.7` (Build `10307`).
+
+### v1.3.6 (Build 10306)
 - **Ottimizzazione Layout Form Mobile**: Convertiti tutti i campi di input nei form Clienti e Sopralluoghi in righe verticali a larghezza piena per la massima leggibilità su smartphone.
 - **Sincronizzazione Automatizzata Repository Release**: Aggiornato il workflow GitHub Actions per sincronizzare automaticamente sia `version.json` che `README.md` sul repository pubblico `GreenBusinessManager-Releases`.
 - **Aggiornamento Dipendenze & Build**: Bumping versione a `1.3.6` (Build `10306`).
