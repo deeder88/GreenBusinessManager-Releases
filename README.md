@@ -1,2 +1,102 @@
-# GreenBusinessManager-Releases
-Green Business Manager Releases
+# 🌿 Green Business Manager
+
+**Applicazione Android nativa offline-first per la gestione completa di aziende di giardinaggio, manutenzione del verde e progettazione di giardini.**
+
+---
+
+## 🚀 Caratteristiche Principali
+
+- **100% Adaptive UX & Layout Multi-Schermo**: Riconoscimento automatico del formato dello schermo (Smartphone, Tablet, Foldable, Desktop) con passaggio dinamico tra `NavigationBar` e `NavigationRail` tramite `NavigationSuiteScaffold` e layout a griglia responsiva (`LazyVerticalGrid`).
+- **100% Locale & Offline-First**: Funziona interamente sullo smartphone senza dipendere da server cloud remoti o connessione Internet costante.
+- **Database Relazionale SQLite (Room)**: Gestione completa di 29 entità relazionali (Clienti, Giardini, Sopralluoghi, Preventivi, Lavori, Manutenzioni Ricorrenti, Spese, Pagamenti, Attrezzature, Materiali e Magazzino).
+- **Personalizzazione Favicon Icona App**: Cambio dinamico dell'icona dell'applicazione visualizzata nella homescreen Android (Smeraldo Classico, Notturno Scuro, Oro Elegante, Salvia & Menta) con supporto ad Adaptive Icons e `<activity-alias>`.
+- **Centro Impostazioni App & Azienda**: Nuova schermata dedicata per la gestione centralizzata delle preferenze generali dell'app, sicurezza PIN, backup Google Drive e dati fiscali aziendali.
+- **Report Economico & Margini**: Controllo economico dettagliato con calcolo del Margine Operativo Lordo, flussi di cassa, ricerca per cantiere, filtri di stato e interfaccia ad alto contrasto (Dark/Light mode).
+- **Generatore di Preventivi PDF**: Elaborazione di preventivi professionali con calcolo automatico di imponibile, IVA, sconti e spese accessorie con esportazione PDF locale.
+- **Integrazione WhatsApp & Sharesheet**: Condivisione dei preventivi in formato PDF tramite l'Android Sharesheet ufficiale.
+- **Backup & Ripristino Google Drive**: Backup programmato giornaliero con archivio `.zip` / `.gbbackup` cifrato, calcolo checksum SHA-256 e verifica di integrità.
+- **Autenticazione & Sicurezza**: Blocco con PIN locale a tentativi limitati e supporto all'autenticazione biometrica Android (`BiometricPrompt`).
+- **Sistema di Aggiornamento OTA**: Rilevamento automatico di nuove release pubblicate sul repository GitHub con supporto alla modalità offline.
+- **Interfaccia Jetpack Compose Material 3**: Design moderno in Verde Bosco / Salvia, supporto sia per Tema Chiaro che Tema Scuro ad alto contrasto.
+
+---
+
+## 🆕 Changelog Versione 1.3.6
+
+### v1.3.6 (Build 10306) - Rilascio Corrente
+- **Ottimizzazione Layout Form Mobile**: Convertiti tutti i campi di input nei form Clienti e Sopralluoghi in righe verticali a larghezza piena per la massima leggibilità su smartphone.
+- **Sincronizzazione Automatizzata Repository Release**: Aggiornato il workflow GitHub Actions per sincronizzare automaticamente sia `version.json` che `README.md` sul repository pubblico `GreenBusinessManager-Releases`.
+- **Aggiornamento Dipendenze & Build**: Bumping versione a `1.3.6` (Build `10306`).
+
+### v1.3.5 (Build 10305)
+- **Supporto Pacchetto Release (`com.greenbusiness.manager.release`)**: Configurato `applicationIdSuffix = ".release"` per le build di produzione per corrispondere al Client ID OAuth 2.0 registrato su Google Cloud Console.
+- **Aggiornamento Dipendenze & Build**: Bumping versione a `1.3.5` (Build `10305`).
+
+### v1.3.4 (Build 10304)
+- **Integrazione Google Cloud Console**: Configurazione definitiva dei Client ID OAuth 2.0 per Debug e Release, sincronizzazione trasparente con Google Drive e pulizia dell'interfaccia di Backup.
+- **Aggiornamento Dipendenze & Build**: Bumping versione a `1.3.4` (Build `10304`).
+
+### v1.3.3 (Build 10303)
+- **Integrazione Google Cloud Console & Drive API**: Migrazione completa a `GoogleSignInClient` e `GoogleAccountCredential` per la gestione nativa OAuth2 di Google Drive.
+- **Strumento Diagnostico SHA-1**: Aggiunto tool integrato per la visualizzazione e la copia rapida del Package Name e dell'impronta digitale SHA-1 per facilitare la configurazione dei Client ID Android su Google Cloud Console.
+- **Aggiornamento Dipendenze & Build**: Bumping versione a `1.3.3` (Build `10303`).
+
+### v1.3.2 (Build 10302)
+- **Listino Prezzi & Servizi**: Tasto eliminazione voce con dialog di conferma, menu a discesa per Categorie ed Unità di misura personalizzabili e dinamici.
+- **Importazione Clienti**: Nuova funzione per importare clienti direttamente dai contatti del telefono / Google o tramite file CSV / Excel.
+- **Sopralluoghi**: Menu a discesa per Tipo Intervento e Stato Giardino con voci predefinite e personalizzazione a testo libero.
+- **Aggiornamento Dipendenze & Build**: Bumping versione a `1.3.2` (Build `10302`).
+
+### v1.3.1 (Build 10301)
+- **Fix Migrazione Database Room (v1 -> v2)**: Implementata `MIGRATION_1_2` con ricreazione e migrazione sicura dei dati della tabella `surveys` per accogliere le nuove colonne mantenendo retrocompatibilità e prevenendo crash all'avvio dell'app.
+- **Aggiornamento Dipendenze & Build**: Bumping versione a `1.3.1` (Build `10301`).
+
+### v1.3.0 (Build 10300)
+- **Adaptive UX & Riconoscimento Automatico dello Schermo**: Implementazione del rilevamento automatico del formato schermo (`WindowSizeClass`) con switch dinamico tra `NavigationBar` inferiore (su smartphone) e `NavigationRail` laterale (su tablet, foldable e desktop) tramite `NavigationSuiteScaffold`.
+- **Griglie Responsive (`LazyVerticalGrid`)**: Convertiti tutti gli elenchi principali (Clienti, Cantieri/Lavori, Preventivi, Sopralluoghi, Spese) in griglie dinamiche che si adattano al numero di colonne disponibili (`GridCells.Adaptive(340.dp)`).
+- **Form Ottimizzati su Display Ampi**: Centratura e contenimento responsive per tutti i form di gestione (`widthIn(max = 840.dp)`).
+- **Aggiornamento Dipendenze & Build**: Bumping versione a `1.3.0` (Build `10300`).
+
+### v1.2.0 (Build 10200)
+- **Favicon App Launcher**: Aggiunta la possibilità di personalizzare l'icona dell'app sulla homescreen Android scegliendo tra 4 temi grafici.
+- **Impostazioni App**: Creata la nuova schermata generale delle Impostazioni dell'App per accedere a dati aziendali, sicurezza, backup e preferenze.
+- **Controllo Economico**: Corretto il bug visivo di contrasto nei testi in modalità scura, introdotta la ricerca cantieri e affinati i calcoli di margine consuntivo e cassa.
+- **Aggiornamento Dipendenze & Build**: Bumping versione a `1.2.0` (Build `10200`).
+
+---
+
+## 🛠️ Stack Tecnologico
+
+- **Linguaggio**: Kotlin 2.0
+- **UI Framework**: Jetpack Compose con Material 3
+- **Architettura**: MVVM + Repository Pattern
+- **Iniezione Dipendenze**: Hilt / Dagger 2
+- **Database Locale**: Room 2.6
+- **Asincronia**: Kotlin Coroutines & Flow
+- **Background Jobs**: WorkManager
+- **Immagini**: Coil
+- **Google Services**: Play Services Auth & Google Drive API v3
+
+---
+
+## 📥 Installazione & Build
+
+### Requisiti
+- Android Studio Ladybug (o successivo)
+- JDK 17
+- Android SDK 35 (Min SDK 26)
+
+### Compilazione via Gradle
+```bash
+# Compila l'APK di debug (v1.3.0)
+./gradlew app:assembleDebug
+
+# Esegue la suite di test unitari
+./gradlew app:testDebugUnitTest
+```
+
+---
+
+## 📄 Licenza
+
+Copyright © 2026 Green Business. Tutti i diritti riservati.
