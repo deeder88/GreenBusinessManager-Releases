@@ -17,13 +17,24 @@
 - **Backup & Ripristino Google Drive**: Backup programmato giornaliero con archivio `.zip` / `.gbbackup` cifrato, calcolo checksum SHA-256 e verifica di integrità.
 - **Autenticazione & Sicurezza**: Blocco con PIN locale a tentativi limitati e supporto all'autenticazione biometrica Android (`BiometricPrompt`).
 - **Sistema di Aggiornamento OTA**: Rilevamento automatico di nuove release pubblicate sul repository GitHub con supporto alla modalità offline.
+- **Previsioni Meteo Multi-Sito & Zona Operativa**: Banner meteo in Home basato sulla posizione corrente (con fallback località aziendale/manuale), aggregazione parallela da più servizi (`Open-Meteo`, `MET Norway`, `Wttr.in`, `7Timer!`, più `OpenWeatherMap` e `WeatherAPI.com` opzionali), pagina di dettaglio comparativa e servizi configurabili dalle Impostazioni App.
 - **Interfaccia Jetpack Compose Material 3**: Design moderno in Verde Bosco / Salvia, supporto sia per Tema Chiaro che Tema Scuro ad alto contrasto.
 
 ---
 
-## 🆕 Changelog Versione 1.5.0
+## 🆕 Changelog Versione 1.5.1
 
-### v1.5.0 (Build 10500) - Rilascio Corrente
+### v1.5.1 (Build 10501) - Rilascio Corrente
+- **Banner Meteo & Aggregatore Multi-Sito**:
+  - Aggiunto banner meteo nella schermata Home con previsione del servizio predefinito nella zona dell'utente (`ACCESS_COARSE_LOCATION` con fallback automatico su città manuale/aziendale).
+  - Implementato aggregatore parallelo multi-sito (`Open-Meteo`, `MET Norway`, `Wttr.in`, `7Timer!`, più `OpenWeatherMap` e `WeatherAPI.com` opzionali con API key) e schermata di dettaglio con consenso aggregato e confronto fonti.
+  - Aggiunta sezione configurabile in **Impostazioni App → Previsioni Meteo & Fonti** (`DataStore Preferences`).
+- **Stabilità, Sicurezza Build & Google Drive OAuth**:
+  - Rimosso il fallback silenzioso a `debug.keystore` nella configurazione firma `release` ed estesa la diagnostica Google Drive OAuth (`Status Code 8/10/12500`).
+  - Spostata su `Dispatchers.IO` l'importazione del logo aziendale e protette le query contatti contro blocchi ANR sul main thread.
+  - Abilitato Predictive Back (`android:enableOnBackInvokedCallback="true"`), migliorata gestione focus/IME nei dropdown editabili e aggiunto `StrictMode` in build debug.
+
+### v1.5.0 (Build 10500)
 - **Iter Operativo Coerente (`Sopralluogo → Preventivo → Lavoro / Manutenzione → Calendario`)**:
   - **Sopralluoghi**: Creazione rapida del giardino direttamente durante il sopralluogo, precompilazione superficie ed elementi verdi, preservazione stato in modifica e marcatura `Preventivato` solo a preventivo realmente salvato.
   - **Preventivo Duale (Form Ordinario vs Form Manutenzione)**: Selettore tipologia tra **Lavoro Ordinario** (durata 1 o più giorni, voci e costi accessori), **Manutenzione Annuale** (12 appuntamenti mensili) e **Manutenzione Estiva** (5 appuntamenti mensili da Maggio a Settembre) con calcolo automatico su canone mensile × mesi attivi e riallineamento riepilogo/PDF.
@@ -102,6 +113,7 @@
 - **Asincronia**: Kotlin Coroutines & Flow
 - **Background Jobs**: WorkManager
 - **Immagini**: Coil
+- **Rete & Persistenza Preferenze**: OkHttp & DataStore Preferences
 - **Google Services**: Play Services Auth & Google Drive API v3
 
 ---
@@ -115,8 +127,11 @@
 
 ### Compilazione via Gradle
 ```bash
-# Compila l'APK di debug (v1.3.0)
+# Compila l'APK di debug (v1.5.1)
 ./gradlew app:assembleDebug
+
+# Compila l'APK release (richiede RELEASE_STORE_FILE o configurazione release.* in local.properties)
+./gradlew app:assembleRelease
 
 # Esegue la suite di test unitari
 ./gradlew app:testDebugUnitTest
