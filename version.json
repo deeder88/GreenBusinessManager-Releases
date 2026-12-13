@@ -2,7 +2,7 @@
   "versionName": "1.5.1",
   "versionCode": 10501,
   "minSupportedVersion": "1.0.0",
-  "releaseNotes": "Rilasciata la versione 1.5.1 con miglioramenti e correzioni.",
+  "releaseNotes": "Release 1.5.1: Banner Meteo in Home con aggregatore multi-sito configurabile dalle opzioni (Open-Meteo, MET Norway, Wttr.in, 7Timer!, OpenWeatherMap, WeatherAPI), fix firma release e diagnostica Google Drive OAuth, spostamento I/O su background thread (prevenzione ANR) e Predictive Back.",
   "downloadUrl": "https://github.com/deeder88/GreenBusinessManager-Releases/releases/latest",
   "forceUpdate": false
 }
