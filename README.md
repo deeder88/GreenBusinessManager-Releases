@@ -22,9 +22,18 @@
 
 ---
 
-## 🆕 Changelog Versione 1.5.1
+## 🆕 Changelog Versione 1.5.2
 
-### v1.5.1 (Build 10501) - Rilascio Corrente
+### v1.5.2 (Build 10502) - Rilascio Corrente
+- **Modulo Incassi & Crediti Completo**:
+  - Nuova schermata **Dettaglio Incasso** con modifica completa, eliminazione, collegamenti rapidi a Cliente/Cantiere/Piano di Manutenzione e azione **Registra Saldo Residuo** con riconciliazione automatica dei crediti precedenti.
+  - Potenziata la lista Incassi con ricerca, filtri per periodo (`Tutto`, `Mese`, `Anno`) e stato (`Incassati`, `Parziali`, `In sospeso`, `Scaduti`), e ripartizione per metodo di pagamento.
+  - Aggiornato il form Incassi con modifica movimenti esistenti, collegamento a Piani di Manutenzione, `DatePicker`, selettore stato/metodi e calcolo residuo assistito.
+  - Inclusi gli acconti `PARTIAL` nei conteggi reali delle entrate (Home, Incassi, Report Economico) e integrati gli incassi dentro **Dettaglio Cliente**, **Dettaglio Cantiere** e **Dettaglio Piano Manutenzione**.
+- **Report Economico Potenziato**:
+  - Aggiunti **Saldo di Cassa reale (`Incassato - Uscite`)**, **Tasso di Incasso % sul Fatturato**, riepilogo entrate per metodo di pagamento, movimenti del periodo cliccabili e stato **Incassato / Residuo** su ogni card cantiere.
+
+### v1.5.1 (Build 10501)
 - **Banner Meteo & Aggregatore Multi-Sito**:
   - Aggiunto banner meteo nella schermata Home con previsione del servizio predefinito nella zona dell'utente (`ACCESS_COARSE_LOCATION` con fallback automatico su città manuale/aziendale).
   - Implementato aggregatore parallelo multi-sito (`Open-Meteo`, `MET Norway`, `Wttr.in`, `7Timer!`, più `OpenWeatherMap` e `WeatherAPI.com` opzionali con API key) e schermata di dettaglio con consenso aggregato e confronto fonti.
@@ -127,7 +136,7 @@
 
 ### Compilazione via Gradle
 ```bash
-# Compila l'APK di debug (v1.5.1)
+# Compila l'APK di debug (v1.5.2)
 ./gradlew app:assembleDebug
 
 # Compila l'APK release (richiede RELEASE_STORE_FILE o configurazione release.* in local.properties)
