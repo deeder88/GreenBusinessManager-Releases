@@ -21,9 +21,24 @@
 
 ---
 
-## 🆕 Changelog Versione 1.3.9
+## 🆕 Changelog Versione 1.5.0
 
-### v1.3.9 (Build 10309) - Rilascio Corrente
+### v1.5.0 (Build 10500) - Rilascio Corrente
+- **Iter Operativo Coerente (`Sopralluogo → Preventivo → Lavoro / Manutenzione → Calendario`)**:
+  - **Sopralluoghi**: Creazione rapida del giardino direttamente durante il sopralluogo, precompilazione superficie ed elementi verdi, preservazione stato in modifica e marcatura `Preventivato` solo a preventivo realmente salvato.
+  - **Preventivo Duale (Form Ordinario vs Form Manutenzione)**: Selettore tipologia tra **Lavoro Ordinario** (durata 1 o più giorni, voci e costi accessori), **Manutenzione Annuale** (12 appuntamenti mensili) e **Manutenzione Estiva** (5 appuntamenti mensili da Maggio a Settembre) con calcolo automatico su canone mensile × mesi attivi e riallineamento riepilogo/PDF.
+  - **Lavori, Manutenzioni & Calendario**: Conversione guidata dal preventivo accettato verso **Lavori** (`Da programmare` o programmazione data `1 giorno` / `Più giorni` con generazione automatica giornate a calendario) o **Manutenzioni Ricorrenti** (appuntamenti mensili allineati per mese senza salti a fine mese).
+  - **Migrazione Database Room (v3 → v4)**: Aggiunte colonne di tracciamento iter senza perdita dati (`MIGRATION_3_4`).
+- **Backup & Google Drive**: Miglioramenti alla sincronizzazione, sicurezza archivi ZIP e diagnostica backup.
+- **Test & Affidabilità**: Aggiunti test unitari per regole mensili/estive, programmazione lavori ordinari e calcoli preventivo.
+
+### v1.4.1 (Build 10401)
+- **Importazione Clienti da Rubrica**: Ottimizzazione importazione clienti dalla rubrica con schermata dedicata.
+
+### v1.4.0 (Build 10400)
+- **Gestionale Spese & Clienti**: Restyling gestionale spese e conferma eliminazione clienti.
+
+### v1.3.9 (Build 10309)
 - **Diagnostica Avanzata Google Auth**: Aggiornati i messaggi di errore per l'autenticazione Google Drive (Status Code 10/12500) evidenziando le cause comuni (ritardo propagazione SHA-1 su Cloud Console, utenti di test in modalità prova, abilitazione API Google Drive).
 - **Aggiornamento Dipendenze & Build**: Bumping versione a `1.3.9` (Build `10309`).
 
