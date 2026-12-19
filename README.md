@@ -22,9 +22,17 @@
 
 ---
 
-## 🆕 Changelog Versione 1.5.2
+## 🆕 Changelog Versione 1.5.3
 
-### v1.5.2 (Build 10502) - Rilascio Corrente
+### v1.5.3 (Build 10503) - Rilascio Corrente
+- **Aggregatore Meteo Orario & Restyling Visuale**:
+  - Riprogettata la schermata di **Dettaglio Meteo** con navigazione a schede quadrate su 3 livelli: **Servizi / Fonti** (`Aggregato`, `Open-Meteo`, `MET Norway`, `Wttr.in`, `7Timer`, `WeatherAPI`), **Giorni** (con previsione min/max e pioggia) e **Dettaglio Orario** (con situazione ora per ora: temperatura, icone meteo, probabilità di pioggia e vento per ogni ora del giorno).
+  - Ottimizzato il layout del **Banner Meteo in Home**: rimossi problemi di sovrapposizione tra badge del provider e testo temperature, ed eliminati gli ingombri eccessivi dei pulsanti di destra.
+- **Gestione Permessi Centralizzata & Banner Home**:
+  - Implementata la verifica centralizzata di tutti i permessi dell'applicazione (Posizione, Notifiche, Contatti, **Fotocamera**, Installazione OTA e Allarmi esatti) con una nuova schermata in **Impostazioni → Permessi & Autorizzazioni**.
+  - Aggiunto un promemoria discreto nella schermata Home in caso di permessi consigliati disattivati con opzione "Non mostrare più".
+
+### v1.5.2 (Build 10502)
 - **Modulo Incassi & Crediti Completo**:
   - Nuova schermata **Dettaglio Incasso** con modifica completa, eliminazione, collegamenti rapidi a Cliente/Cantiere/Piano di Manutenzione e azione **Registra Saldo Residuo** con riconciliazione automatica dei crediti precedenti.
   - Potenziata la lista Incassi con ricerca, filtri per periodo (`Tutto`, `Mese`, `Anno`) e stato (`Incassati`, `Parziali`, `In sospeso`, `Scaduti`), e ripartizione per metodo di pagamento.
