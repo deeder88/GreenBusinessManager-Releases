@@ -1,8 +1,8 @@
 {
-  "versionName": "1.5.3",
-  "versionCode": 10503,
+  "versionName": "1.5.4",
+  "versionCode": 10504,
   "minSupportedVersion": "1.0.0",
-  "releaseNotes": "Rilasciata la versione 1.5.3 con miglioramenti e correzioni.",
+  "releaseNotes": "Rilasciata la versione 1.5.4 con miglioramenti e correzioni.",
   "downloadUrl": "https://github.com/deeder88/GreenBusinessManager-Releases/releases/latest",
   "forceUpdate": false
 }

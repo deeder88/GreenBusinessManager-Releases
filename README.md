@@ -22,9 +22,13 @@
 
 ---
 
-## 🆕 Changelog Versione 1.5.3
+## 🆕 Changelog Versione 1.5.4
 
-### v1.5.3 (Build 10503) - Rilascio Corrente
+### v1.5.4 (Build 10504) - Rilascio Corrente
+- **Ottimizzazione Layout Registro Spese**:
+  - Riprogettata la schermata **Registro Spese** (`ExpenseListScreen`) per dispositivi compatti: sostituita la card verticale di riepilogo con una card orizzontale a riga singola ed unificati i filtri di periodo e categoria in un'unica barra orizzontale scorrevole (`LazyRow`), liberando oltre il 40% dello spazio verticale utile per la lista delle spese.
+
+### v1.5.3 (Build 10503)
 - **Aggregatore Meteo Orario & Restyling Visuale**:
   - Riprogettata la schermata di **Dettaglio Meteo** con navigazione a schede quadrate su 3 livelli: **Servizi / Fonti** (`Aggregato`, `Open-Meteo`, `MET Norway`, `Wttr.in`, `7Timer`, `WeatherAPI`), **Giorni** (con previsione min/max e pioggia) e **Dettaglio Orario** (con situazione ora per ora: temperatura, icone meteo, probabilità di pioggia e vento per ogni ora del giorno).
   - Ottimizzato il layout del **Banner Meteo in Home**: rimossi problemi di sovrapposizione tra badge del provider e testo temperature, ed eliminati gli ingombri eccessivi dei pulsanti di destra.
