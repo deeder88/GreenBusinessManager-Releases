@@ -22,9 +22,16 @@
 
 ---
 
-## 🆕 Changelog Versione 1.5.4
+## 🆕 Changelog Versione 1.5.5
 
-### v1.5.4 (Build 10504) - Rilascio Corrente
+### v1.5.5 (Build 10505) - Rilascio Corrente
+- **Autocompletamento Indirizzi & Mappe Navigatore**:
+  - Implementata la ricerca ed autocompletamento in tempo reale degli indirizzi nei form **Clienti**, **Giardini / Proprietà** e **Sopralluoghi** tramite `AddressGeocodingService` (integrazione Geocoder e Nominatim OpenStreetMap): selezionando un suggerimento, i campi **Via**, **Città**, **Provincia** e **CAP** vengono compilati automaticamente.
+  - Aggiunto il pulsante **"Naviga"** con avvio diretto a Google Maps / Navigatore installato nelle schede di dettaglio **Cliente**, **Cantiere** e **Sopralluogo**.
+- **Perfezionamento Registro Spese**:
+  - Aggiunta la barra di ricerca a linea singola `"Cerca spesa"` ed il tasto filtri con pannello a scomparsa `ModalBottomSheet`.
+
+### v1.5.4 (Build 10504)
 - **Ottimizzazione Layout Registro Spese**:
   - Riprogettata la schermata **Registro Spese** (`ExpenseListScreen`) per dispositivi compatti: sostituita la card verticale di riepilogo con una card orizzontale a riga singola ed unificati i filtri di periodo e categoria in un'unica barra orizzontale scorrevole (`LazyRow`), liberando oltre il 40% dello spazio verticale utile per la lista delle spese.
 
