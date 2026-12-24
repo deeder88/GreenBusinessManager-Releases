@@ -22,9 +22,19 @@
 
 ---
 
-## 🆕 Changelog Versione 1.5.5
+## 🆕 Changelog Versione 1.5.6
 
-### v1.5.5 (Build 10505) - Rilascio Corrente
+### v1.5.6 (Build 10506) - Rilascio Corrente
+- **Vista Mese Calendario stile Google Calendar**:
+  - Riprogettata la vista **Mese** con griglia full-width, giorni adiacenti attenuati, celle con badge Oggi/Selezionato e fino a 3 appuntamenti visibili colorati per stato visita (`+N altri` per overflow).
+  - Tap su un giorno apre un pannello `ModalBottomSheet` con elenco interventi cliccabili e collegamento rapido alla vista Giorno.
+  - Tab modalità full-width su riga singola (`Agenda`, `Giorno`, `Settimana`, `Mese`) e date localizzate in italiano.
+- **Fix Contrasto, Badge e Layout UI**:
+  - Risolto il problema dei testi/icone grigi illeggibili sostituendo `colorScheme.outline` con `onSurfaceVariant` su 18 schermate dell'app (mantenendo intatti i bordi `BorderStroke`).
+  - Corretto `StatusChip` (single-line, contrasto potenziato in light mode) e allineati header/badge in **Scheda Cliente**, **Dettaglio Sopralluogo** e **Scheda Cantiere**.
+  - Ridisegnate le azioni rapide di contatto cliente con pulsanti circolari proporzionati, uniformate le altezze delle card azione rapida e compattati header/pulsanti nelle tab **Visite** e **Foto**.
+
+### v1.5.5 (Build 10505)
 - **Autocompletamento Indirizzi & Mappe Navigatore**:
   - Implementata la ricerca ed autocompletamento in tempo reale degli indirizzi nei form **Clienti**, **Giardini / Proprietà** e **Sopralluoghi** tramite `AddressGeocodingService` (integrazione Geocoder e Nominatim OpenStreetMap): selezionando un suggerimento, i campi **Via**, **Città**, **Provincia** e **CAP** vengono compilati automaticamente.
   - Aggiunto il pulsante **"Naviga"** con avvio diretto a Google Maps / Navigatore installato nelle schede di dettaglio **Cliente**, **Cantiere** e **Sopralluogo**.
@@ -155,7 +165,7 @@
 
 ### Compilazione via Gradle
 ```bash
-# Compila l'APK di debug (v1.5.2)
+# Compila l'APK di debug (v1.5.6)
 ./gradlew app:assembleDebug
 
 # Compila l'APK release (richiede RELEASE_STORE_FILE o configurazione release.* in local.properties)
